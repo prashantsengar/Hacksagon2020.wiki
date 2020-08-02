@@ -24,12 +24,16 @@ If you need help, the app provides you three different methods for calling for h
 
 ## 5. Share Live Location
 If you are near an unsafe area or in an unsafe area and want to Share Your Live Location with your Loved Ones(Prime Contact). This app will send 
-Location of the User(in Lattitude & Longtitude) to Prime Contact of the User.
+Location of the User(in Lattitude & Longtitude) to Prime Contact of the User. Prime Contact can see user's location on the map.
+
 And this feature can be very Helpful in some Dangerous situation for the User.
 
 ## 6. Real time Microphone
+If User wants to Call his/her Prime Contact . He can do by just clicking Microphone On and app will connect User to his Prime Contact.
 
 ## 7. Camera Sharing
+In the same way as Real time Microphone if user even wants to share his/her Camera with his prime Contact. He can do it Turning Camera sharing Button
+On and his pictures will be taken on regular intervals and will be send to his Prime Contact.
 
 ## 8. Update Crime Spot [Can be used by Police Personnels]
 
