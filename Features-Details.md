@@ -36,5 +36,6 @@ In the same way as Real time Microphone if user even wants to share his/her Came
 On and his pictures will be taken on regular intervals and will be send to his Prime Contact.
 
 ## 8. Update Crime Spot [Can be used by Police Personnels]
+This feature will help the Police Personnels of Local area to Update Crime Spot on the Map.
 
 ## 9. Technology Stack
