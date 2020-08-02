@@ -23,6 +23,9 @@ If you need help, the app provides you three different methods for calling for h
 3. when near an unsafe area, a notification will be provided
 
 ## 5. Share Live Location
+If you are near an unsafe area or in an unsafe area and want to Share Your Live Location with your Loved Ones(Prime Contact). This app will send 
+Location of the User(in Lattitude & Longtitude) to Prime Contact of the User.
+And this feature can be very Helpful in some Dangerous situation for the User.
 
 ## 6. Real time Microphone
 
