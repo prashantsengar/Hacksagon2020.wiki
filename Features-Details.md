@@ -18,6 +18,16 @@ If you are near an unsafe area, the app sends you a notification informing you a
 ## 4. SOS [VERY IMPORTANT AND UNIQUE FEATURE]
 If you need help, the app provides you three different methods for calling for help. First method is by using the button in the application
 
-1. finds nearby hospitals and police stations/personnels and sends them SOS notification with location and phone number for faster access. Keeps increasing search area in case no-one is nearby
-2. turns on bluetooth when SOS called so that search is easier. mic and cam sharing automatically
+1. finds nearby hospitals and police stations/Personnels and sends them SOS notification with location and phone number for faster access. Keeps increasing search area in case no-one is nearby
+2. turns on Bluetooth when SOS called so that search is easier. mic and cam sharing automatically
 3. when near an unsafe area, a notification will be provided
+
+## 5. Share Live Location
+
+## 6. Real time Microphone
+
+## 7. Camera Sharing
+
+## 8. Update Crime Spot [Can be used by Police Personnels]
+
+## 9. Technology Stack
