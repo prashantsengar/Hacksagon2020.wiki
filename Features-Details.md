@@ -35,7 +35,11 @@ If User wants to Call his/her Prime Contact . He can do by just clicking Microph
 In the same way as Real time Microphone if user even wants to share his/her Camera with his prime Contact. He can do it Turning Camera sharing Button
 On and his pictures will be taken on regular intervals and will be send to his Prime Contact.
 
-## 8. Update Crime Spot [Can be used by Police Personnels]
+If there is network issues at User's side then app will store images in local database. And as soon as it will connect to the network, will send 
+images to Prime Contact. 
+
+## 8. Update Crime Spot [For Police Personnels]
 This feature will help the Police Personnels of Local area to Update Crime Spot on the Map.
 
-## 9. Technology Stack
+We are providing a Web Portal for Super Admin of Police Department(Like DSP or SP) to add sub-admins to Update Crime Spot. This portal will provide all the functionalities of Creating , Deleting sub-admins , giving permissions to do different things.
+
