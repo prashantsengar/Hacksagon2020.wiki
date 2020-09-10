@@ -3,17 +3,15 @@ iSafe
 There will be two documentations, one for the Android app and the other for the API
 
 # InsertACoolNameHere
-SIH2020 - BC74 - InsertACoolNameHere - IIIT Una
+Hacksagon20202020 - InsertACoolNameHere - IIIT Una
 
 ## Important Links
-[SIH Proposal](https://drive.google.com/file/d/171J-jXCpIm7Sq7dt7YiNh-AeD_OvxeJ3/view?usp=sharing) for our team 
-[Demo video](https://youtu.be/y5yd9nk33j0) for the last updated app
 [Wiki](https://github.com/prashantsengar/InsertACoolNameHere/wiki) with the complete documentation
 [API](https://sihapi.psproject.repl.co/)
 [Portal](https://isafeadminportal.psproject.repl.co/)
 
 ### Clone this Project using command
-    git clone https://github.com/prashantsengar/InsertACoolNameHere.git
+    git clone https://github.com/prashantsengar/Hacksagon2020.git
     
 ## This Project contains the following 3 Parts
 
@@ -23,13 +21,13 @@ SIH2020 - BC74 - InsertACoolNameHere - IIIT Una
  4. A Civilian Side app
  
  ### Please refer to all the features here: 
- https://github.com/prashantsengar/InsertACoolNameHere/wiki/Features-Details
+ https://github.com/prashantsengar/Hacksagon2020/wiki/Features-Details
  
  ### All of API documentation is well crafted here 
- https://github.com/prashantsengar/InsertACoolNameHere/wiki/API-Documentation
+ https://github.com/prashantsengar/Hacksagon2020/wiki/API-Documentation
  
  We are using Quad-trees to store the location of the crime spots and police/hospital locations. It gives us faster access at no addition costs. 
  ### Everything about them has been explained here
-https://github.com/prashantsengar/InsertACoolNameHere/wiki/Using-QuadTree
+https://github.com/prashantsengar/Hacksagon2020/wiki/Using-QuadTree
  
  

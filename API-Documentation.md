@@ -1,4 +1,4 @@
-_InsertACoolNameHere - IIIT Una - SIH 2020_
+_InsertACoolNameHere - IIIT Una - Hacksagon2020_
 
 ## Idea
 The API is currently hosted on repl.it and will be moved to AWS or heroku after all the work is finished. It has basic endpoints for the usage of the application and uses firebase for the database. 
